@@ -2,6 +2,8 @@
 
 Rule-based triage of the sample support inbox. The generated CSV is included so the 24 decisions can be reviewed without running the script.
 
+The note to the client is in [NOTE.md](NOTE.md).
+
 Run with Python 3.10 or newer:
 
 ```sh
@@ -9,6 +11,8 @@ python triage.py
 ```
 
 This reads `data/client-inbox.json` and writes `output/triage.csv` with one row per email: `id`, `case`, `category`, `route`, `reason`, `draft`, and `data_as_of`. `case` is the normalized ticket ID when one can be extracted; otherwise it is `email:<id>`.
+
+The sample data is invented and committed so it runs as-is. Real client data would never go in the repo.
 
 Rows are ordered by route: `human_urgent`, `human_review`, specialist and `covered_by_latest` rows, then `status_draft`. Inbox order is retained within each group. For a ticket with multiple emails, only the latest email can carry a draft; an earlier draft candidate is marked `covered_by_latest` and points to the later email in `reason`.
 
