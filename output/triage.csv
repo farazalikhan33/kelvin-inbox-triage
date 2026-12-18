@@ -1,0 +1,25 @@
+id,case,category,route,reason,draft,data_as_of
+m01,SR-40112,repeat_visit_followup,human_urgent,"Repeated contact about SR-40112, with a visit scheduled for the email day.",,
+m03,SR-39877,complaint,human_urgent,"Complaint, damage, or strong dissatisfaction cue.",,
+m07,SR-40112,repeat_visit_followup,human_urgent,"Repeated contact about SR-40112, with a visit scheduled for the email day.",,
+m11,email:m11,safety,human_urgent,Possible appliance safety issue.,,
+m15,SR-40112,complaint,human_urgent,"Complaint, damage, or strong dissatisfaction cue.",,
+m20,SR-40093,complaint,human_urgent,"Complaint, damage, or strong dissatisfaction cue.",,
+m02,email:m02,refund,human_review,Refund needs an order lookup and human review.,,
+m04,SR-40130,unassigned_visit,human_review,SR-40130 has no assigned technician or visit date.,,
+m08,SR-40141,sensitive_documents,human_review,Contains redacted identity information; restrict handling.,,
+m13,SR-40126,cancellation,human_review,Cancellation requires a verified system action.,,
+m14,email:m14,unknown_reference,human_review,Partial ticket ID; request the complete reference.,,
+m18,email:m18,refund,human_review,Refund needs an order lookup and human review.,,
+m21,SR-40160,unknown_reference,human_review,SR-40160 is absent from the ticket export.,,
+m06,email:m06,vendor_invoice,accounts_payable,Supplier payment request.,,
+m12,SR-40099,routine_status,covered_by_latest,Covered by later email m22 for SR-40099; reply there instead.,,
+m16,email:m16,sales,business_inquiries,Business solicitation.,,
+m23,email:m23,new_booking,bookings,New installation request.,,
+m05,SR-40087,routine_status,status_draft,SR-40087 matches the ticket export.,"Hi, thanks for getting in touch. Your split AC service visit (SR-40087) is scheduled for 12 Dec, 2–5 pm. Regards, Kelvin Support",2026-12-11T07:00:00+05:30 — verify current status before sending.
+m09,SR-40155,routine_status,status_draft,SR-40155 matches the ticket export.,"Hi, thanks for getting in touch. Your dishwasher service visit (SR-40155) is scheduled for 15 Dec, 10 am–1 pm. Regards, Kelvin Support",2026-12-11T07:00:00+05:30 — verify current status before sending.
+m10,SR-40102,routine_status,status_draft,SR-40102 matches the ticket export.,"Hi, thanks for getting in touch. We're waiting for a part for your chimney service (SR-40102), so there isn't a visit date yet. Sorry for the wait. Regards, Kelvin Support",2026-12-11T07:00:00+05:30 — verify current status before sending.
+m17,SR-40144,routine_status,status_draft,SR-40144 matches the ticket export.,"Hi, thanks for getting in touch. Your split AC service visit (SR-40144) is scheduled for 12 Dec, 2–5 pm. Regards, Kelvin Support",2026-12-11T07:00:00+05:30 — verify current status before sending.
+m19,SR-40118,routine_status,status_draft,SR-40118 matches the ticket export.,"Hi, thanks for getting in touch. Your water purifier service visit (SR-40118) is scheduled for 13 Dec, 10 am–1 pm. Regards, Kelvin Support",2026-12-11T07:00:00+05:30 — verify current status before sending.
+m22,SR-40099,routine_status,status_draft,SR-40099 matches the ticket export.,"Hi, thanks for getting in touch. Your refrigerator service visit (SR-40099) is scheduled for 12 Dec, 10 am–1 pm. Regards, Kelvin Support",2026-12-11T07:00:00+05:30 — verify current status before sending.
+m24,SR-40133,routine_status,status_draft,SR-40133 matches the ticket export.,"Hi, thanks for getting in touch. Your microwave service visit (SR-40133) is scheduled for 14 Dec, 2–5 pm. Regards, Kelvin Support",2026-12-11T07:00:00+05:30 — verify current status before sending.
